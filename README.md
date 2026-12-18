@@ -23,7 +23,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-8a1c2b?style=flat-square"></a>
   <img alt="Codex and Claude Code" src="https://img.shields.io/badge/Codex%20%C2%B7%20Claude%20Code%20%C2%B7%20MCP-1b2333?style=flat-square">
   <img alt="Status: experimental, version 0.3.0" src="https://img.shields.io/badge/status-experimental%20v0.3.0-5d6270?style=flat-square">
-  <a href="https://github.com/mihirkavi/indian-law-official-sources/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/indian-law-official-sources/ci.yml?branch=main&style=flat-square&label=CI&color=1b2333"></a>
+  <a href="https://github.com/mihirkavi/IndianLawPlugin/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mihirkavi/IndianLawPlugin/ci.yml?branch=main&style=flat-square&label=CI&color=1b2333"></a>
 </p>
 
 > [!IMPORTANT]
@@ -77,14 +77,14 @@ Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/) and put 
 **Claude Code**
 
 ```text
-/plugin marketplace add mihirkavi/indian-law-official-sources
+/plugin marketplace add mihirkavi/IndianLawPlugin
 /plugin install indian-law@indian-law-local
 ```
 
 **Codex**
 
 ```sh
-codex plugin marketplace add mihirkavi/indian-law-official-sources --ref v0.3.0
+codex plugin marketplace add mihirkavi/IndianLawPlugin --ref v0.3.0
 codex plugin add indian-law@indian-law-local
 ```
 
@@ -223,7 +223,7 @@ python3 -m venv .venv
 
 Read [data handling](PRIVACY.md), [contribution guidance](CONTRIBUTING.md) and [changes](CHANGELOG.md). The code and documentation are [MIT licensed](LICENSE); that does not relicense linked government records, legal documents, third-party dependencies or trademarks. Government records are not bundled, and no government affiliation is claimed.
 
-Maintained by [Mihir Kavishwar](https://github.com/mihirkavi). Report reproducible public examples through [GitHub issues](https://github.com/mihirkavi/indian-law-official-sources/issues), without client files, identifiers or credentials.
+Maintained by [Mihir Kavishwar](https://github.com/mihirkavi). Report reproducible public examples through [GitHub issues](https://github.com/mihirkavi/IndianLawPlugin/issues), without client files, identifiers or credentials.
 
 <p align="center">
   <br>

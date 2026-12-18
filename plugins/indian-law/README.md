@@ -8,8 +8,8 @@ Install through the public repository marketplace or import the skill into a com
 
 Codex installation, native Codex MCP calls and the CLI fallback passed live tests. A Claude Code prompt called the MCP tools natively and produced a quote-checked brief. The exploratory comparison found one public judgment retrieval gain, with correctness tied; no general accuracy or private-access improvement was established. A lawyer reviews interpretations/drafts. Exact text matches do not certify legal holdings, paragraph numbers or currentness.
 
-[Full documentation, installation and evaluation](https://github.com/mihirkavi/indian-law-official-sources)
+[Full documentation, installation and evaluation](https://github.com/mihirkavi/IndianLawPlugin)
 
-[Data handling](https://github.com/mihirkavi/indian-law-official-sources/blob/main/PRIVACY.md) · [Support](https://github.com/mihirkavi/indian-law-official-sources/issues) · [MIT license](LICENSE)
+[Data handling](https://github.com/mihirkavi/IndianLawPlugin/blob/main/PRIVACY.md) · [Support](https://github.com/mihirkavi/IndianLawPlugin/issues) · [MIT license](LICENSE)
 
 The license covers this package, not linked government records or third-party dependencies. No government affiliation is claimed.

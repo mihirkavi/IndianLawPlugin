@@ -18,8 +18,8 @@
     ]
   },
   "mcpServers": "./.mcp.json",
-  "homepage": "https://github.com/mihirkavi/indian-law-official-sources",
-  "repository": "https://github.com/mihirkavi/indian-law-official-sources",
+  "homepage": "https://github.com/mihirkavi/IndianLawPlugin",
+  "repository": "https://github.com/mihirkavi/IndianLawPlugin",
   "license": "MIT",
   "keywords": [
     "indian-law",
